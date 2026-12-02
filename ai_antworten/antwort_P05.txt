@@ -1,0 +1,19 @@
+Antwort Prompt 5
+
+1. Gezieltes No-Show-Management für Patienten mit früheren Fehlterminen
+
+Maßnahme: Patienten mit einer Historie von No-Shows sollten in ein spezielles Betreuungsprogramm aufgenommen werden (zusätzliche Erinnerungen, Bestätigungsanruf, einfache Umbuchungsmöglichkeit). Die Odds Ratio von 1,72 zeigt, dass frühere No-Shows der stärkste positive Prädiktor im Modell sind. Der erwartete Nutzen ist eine deutliche Senkung der Ausfallquote bei der höchsten Risikogruppe.
+
+Was dagegen sprechen könnte: Die Maßnahme verursacht zusätzlichen Personalaufwand und kann von Patienten als Stigmatisierung oder übermäßige Kontrolle wahrgenommen werden.
+
+2. Fokus auf Routinetermine statt dringliche Termine
+
+Maßnahme: Für Routinetermine sollten zusätzliche Erinnerungs- und Bestätigungsprozesse eingesetzt werden. Die Odds Ratio von 0,50 für Routinetermine und 0,20 für dringliche Termine deutet darauf hin, dass Patienten dringliche Termine deutlich seltener versäumen und das Risiko daher insbesondere bei weniger dringlich wahrgenommenen Besuchen liegt. Der erwartete Nutzen ist eine effizientere Nutzung der Ressourcen, da Maßnahmen auf die risikoreicheren Terminarten konzentriert werden.
+
+Was dagegen sprechen könnte: Der Zusammenhang könnte teilweise dadurch erklärt werden, dass dringliche Termine von Natur aus wichtiger erscheinen; zusätzliche Maßnahmen bei Routinebesuchen könnten daher nur begrenzte Wirkung haben.
+
+3. Zusätzliche Unterstützung für ältere Patienten reduzieren bzw. auf Jüngere fokussieren
+
+Maßnahme: Erinnerungs- und Engagement-Maßnahmen sollten eher auf jüngere Patienten ausgerichtet werden. Die Odds Ratio für Alter = 0,97 bedeutet, dass das No-Show-Risiko mit zunehmendem Alter leicht sinkt. Der erwartete Nutzen ist eine bessere Zielgruppensteuerung, indem Ressourcen stärker bei den vergleichsweise risikoreicheren jüngeren Patienten eingesetzt werden.
+
+Was dagegen sprechen könnte: Der Effekt ist relativ klein (0,97 nahe 1,0) und könnte in der Praxis weniger relevant sein als andere Einflussfaktoren. Zudem besteht die Gefahr, ältere Patienten mit tatsächlichem Unterstützungsbedarf zu übersehen.

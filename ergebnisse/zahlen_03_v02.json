@@ -1,0 +1,117 @@
+[
+ {
+  "Abschnitt":"1",
+  "Kennzahl":"Korrelation Patienten–Personal",
+  "Wert":"0,81"
+ },
+ {
+  "Abschnitt":"1",
+  "Kennzahl":"Wartezeit Mittel \/ SD (Min)",
+  "Wert":"11,38 \/ 3,48"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"Train-\/Testtage",
+  "Wert":"67 \/ 23"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"Baseline: Train-R² \/ Test-MAE \/ Test-RMSE \/ Test-R²",
+  "Wert":"0,000 \/ 3,057 \/ 3,636 \/ -0,000"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"Lineare Regression: Train-R² \/ Test-MAE \/ Test-RMSE \/ Test-R²",
+  "Wert":"0,713 \/ 2,161 \/ 2,543 \/ 0,511"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"Entscheidungsbaum: Train-R² \/ Test-MAE \/ Test-RMSE \/ Test-R²",
+  "Wert":"0,624 \/ 2,748 \/ 3,517 \/ 0,064"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"Random Forest: Train-R² \/ Test-MAE \/ Test-RMSE \/ Test-R²",
+  "Wert":"0,777 \/ 1,956 \/ 2,367 \/ 0,576"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"Gradient Boosting: Train-R² \/ Test-MAE \/ Test-RMSE \/ Test-R²",
+  "Wert":"0,841 \/ 2,086 \/ 2,591 \/ 0,492"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"Koeffizienten LR (Training): Patienten \/ Personal \/ Wochenende",
+  "Wert":"+0,553 \/ -1,675 \/ +2,434"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"5-fach-CV alle 90 Tage (Kurs) Lineare Regression: R² Mittel \/ SD",
+  "Wert":"0,563 \/ 0,163"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"5-fach-CV alle 90 Tage (Kurs) Random Forest: R² Mittel \/ SD",
+  "Wert":"0,405 \/ 0,258"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Wiederholte CV Training Baseline: MAE ± SD \/ R² ± SD",
+  "Wert":"2,715 ± 0,536 \/ -0,109 ± 0,164"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Wiederholte CV Training Lineare Regression: MAE ± SD \/ R² ± SD",
+  "Wert":"1,531 ± 0,295 \/ 0,615 ± 0,185"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Wiederholte CV Training Entscheidungsbaum: MAE ± SD \/ R² ± SD",
+  "Wert":"2,366 ± 0,447 \/ 0,083 ± 0,414"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Wiederholte CV Training Random Forest: MAE ± SD \/ R² ± SD",
+  "Wert":"1,976 ± 0,382 \/ 0,339 ± 0,327"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Wiederholte CV Training Gradient Boosting: MAE ± SD \/ R² ± SD",
+  "Wert":"1,919 ± 0,366 \/ 0,389 ± 0,291"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"LR genauer als RF in Anteil der CV-Aufteilungen",
+  "Wert":"95 %"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Verbesserung Test-MAE gegenüber Baseline",
+  "Wert":"29,3 %"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"90-%-Bereich der Fehler (Training, Out-of-Fold, Min)",
+  "Wert":"-2,91 bis 3,38"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Testtage im 90-%-Bereich (Training)",
+  "Wert":"17 von 23"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"90-%-Bereich der Fehler (alle 90 Tage, OOF, 20 Aufteilungen)",
+  "Wert":"-3,0 bis 4,3"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Anteil Fehler innerhalb ± 4 Min",
+  "Wert":"93 %"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Shapiro-Wilk p (Residuen, 90 Tage)",
+  "Wert":"0,0125"
+ }
+]

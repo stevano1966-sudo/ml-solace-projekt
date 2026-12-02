@@ -1,0 +1,77 @@
+[
+ {
+  "Frage":"F1",
+  "Kennzahl":"Train-\/Testtage",
+  "Wert":"67 \/ 23"
+ },
+ {
+  "Frage":"F1",
+  "Kennzahl":"Gelernte Steigung (Min je geplantem Patient, nur 1 Merkmal)",
+  "Wert":"0,314"
+ },
+ {
+  "Frage":"F1",
+  "Kennzahl":"Test-MAE Modell (1 Merkmal)",
+  "Wert":"1,901"
+ },
+ {
+  "Frage":"F1",
+  "Kennzahl":"Test-MAE Baseline (Trainingsmittelwert)",
+  "Wert":"3,057"
+ },
+ {
+  "Frage":"F1",
+  "Kennzahl":"Test-R² (1 Merkmal)",
+  "Wert":"0,549"
+ },
+ {
+  "Frage":"F1",
+  "Kennzahl":"1-NN Train-MAE \/ Test-MAE",
+  "Wert":"2,064 \/ 3,100"
+ },
+ {
+  "Frage":"F2",
+  "Kennzahl":"Train-\/Testpatienten, No-Shows im Test",
+  "Wert":"300 \/ 100, 13"
+ },
+ {
+  "Frage":"F2",
+  "Kennzahl":"AUC logistische Regression (4 numerische Merkmale)",
+  "Wert":"0,753"
+ },
+ {
+  "Frage":"F2",
+  "Kennzahl":"Silhouette K-Means k=3 (4 Merkmale, = LS11)",
+  "Wert":"0,319"
+ },
+ {
+  "Frage":"F2",
+  "Kennzahl":"No-Show-Rate je Cluster",
+  "Wert":"0: 39,1 %, 1: 5,4 %, 2: 6,7 %"
+ },
+ {
+  "Frage":"F2",
+  "Kennzahl":"ARI Cluster vs. true_segment",
+  "Wert":"0,366"
+ },
+ {
+  "Frage":"F2",
+  "Kennzahl":"PCA: erklärte Streuung 2 Achsen",
+  "Wert":"79,4 %"
+ },
+ {
+  "Frage":"F3",
+  "Kennzahl":"No-Shows gesamt",
+  "Wert":"54 von 400 (13,5 %)"
+ },
+ {
+  "Frage":"F3",
+  "Kennzahl":"Baseline 'alle erscheinen' Test: Accuracy \/ Recall",
+  "Wert":"0,870 \/ 0,000"
+ },
+ {
+  "Frage":"F3",
+  "Kennzahl":"Echte No-Shows im Test unter Schwelle 0,5",
+  "Wert":"12 von 13"
+ }
+]

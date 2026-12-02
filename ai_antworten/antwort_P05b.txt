@@ -1,0 +1,52 @@
+Antwort P05b – Weitere Maßnahmen aus der Koeffiziententabelle (mit Intervallen)
+
+Maßnahme 1: Priorisierung von Patienten mit No-Show-Historie für intensive Terminbestätigung
+
+Patienten mit früheren No-Shows sollten in eine Risikoliste aufgenommen und vor dem Termin gezielt kontaktiert werden (z. B. persönlicher Anruf statt Standarderinnerung). Jeder zusätzliche frühere No-Show erhöht die Odds eines erneuten No-Shows um den Faktor 1,72 (95-%-KI: 1,38–2,13; p < 0,001); das Intervall liegt vollständig oberhalb von 1 und der Effekt ist vergleichsweise präzise geschätzt. Erwarteter Nutzen: Ressourcen werden auf die klarste identifizierte Risikogruppe konzentriert und No-Shows könnten effizienter reduziert werden.
+
+Maßnahme 2: Spezielles Management für Follow-up-Termine
+
+Follow-up-Termine sollten organisatorisch überprüft werden, beispielsweise durch zusätzliche Terminbestätigung, Terminflexibilität oder gezielte Nachfrage nach Terminbarrieren. Die Referenzkategorie ist „Follow-up“; Urgent-Termine zeigen deutlich geringere No-Show-Odds (OR 0,20; 95-%-KI: 0,05–0,88), was darauf hindeutet, dass Follow-up-Termine ein höheres Risiko aufweisen. Erwarteter Nutzen: Verbesserung der Anwesenheitsquote in der Terminart, die im Modell als risikoreicher erscheint.
+
+Einschränkung: Die Maßnahme richtet sich gegen die Terminart als organisatorischen Kontext. Das Modell beweist nicht, dass eine Änderung der Terminart selbst das Verhalten ursächlich verändert.
+
+Maßnahme 3: Pilotprojekt für Patienten mit langer Besuchspause
+
+Patienten, deren letzter Besuch lange zurückliegt, könnten vor der Terminvergabe oder kurz vor dem Termin zusätzlich aktiviert werden (z. B. Nachfrage nach aktuellem Bedarf oder erneute Terminbestätigung). Der Koeffizient für „days_since_last_visit“ liegt knapp unter 1 (OR 0,995; 95-%-KI: 0,990–1,000; p = 0,048), was auf einen sehr kleinen Zusammenhang hindeutet. Erwarteter Nutzen: Falls der Effekt real ist, könnten vereinzelte No-Shows reduziert werden; aufgrund der Unsicherheit sollte dies zunächst nur als Pilot und nicht als groß angelegte Maßnahme erfolgen.
+
+Einschränkung: Der Effekt ist sehr klein, das Konfidenzintervall berührt praktisch den Null-Effekt, und bei zehn gleichzeitig getesteten Koeffizienten könnte dies auch ein Zufallsbefund sein.
+
+Merkmale, aus denen bewusst keine Maßnahme abgeleitet wird
+
+insurance_type (Medicare, Private)
+
+Breite Konfidenzintervalle (Medicare: 0,53–5,41; Private: 0,44–2,51) und nicht signifikante Ergebnisse.
+Zudem besteht die Gefahr, indirekt sozioökonomische Unterschiede abzubilden. Der Versicherungstyp wurde bereits zurecht als Prädiktor kritisch hinterfragt.
+
+visit_type = Routine
+
+OR 0,50, aber 95-%-KI 0,22–1,11 umfasst den Null-Effekt.
+Die Daten tragen keine belastbare Unterscheidung zwischen Routine- und Follow-up-Terminen.
+
+reminder_opt_in
+
+OR 1,08 (95-%-KI: 0,50–2,32), kein belastbarer Zusammenhang.
+Aus den Beobachtungsdaten folgt nicht, dass Erinnerungen unwirksam wären; lediglich dieses Merkmal zeigt keinen klaren Effekt.
+
+distance_miles
+
+OR 1,03 (95-%-KI: 0,95–1,12), kein erkennbarer Zusammenhang.
+Keine Grundlage für Maßnahmen wie Transportprogramme oder Terminsteuerung nach Entfernung.
+
+age
+
+OR 0,97 (95-%-KI: 0,93–1,00), p = 0,079.
+Der Effekt ist statistisch unsicher und Alter ist ein geschütztes bzw. sensibles Merkmal. Selbst bei stärkerer Evidenz wären altersbasierte Interventionen kritisch zu prüfen.
+
+avg_visits_per_year
+
+OR 0,87 (95-%-KI: 0,64–1,20), breites Intervall und kein signifikanter Effekt.
+Keine ausreichend belastbare Grundlage für operative Maßnahmen.
+Gesamteinschätzung für die Klinikleitung
+
+Nach Berücksichtigung der Konfidenzintervalle, der kleinen Stichprobe (41 No-Shows), der zehn simultan getesteten Koeffizienten und des Beobachtungscharakters der Daten bleibt previous_no_shows der einzige robuste Ansatzpunkt für eine operative Maßnahme. Die Hinweise zu Follow-up-Terminen sind plausibel genug für organisatorische Verbesserungen. Für days_since_last_visit reicht die Evidenz höchstens für einen vorsichtigen Pilotversuch; die übrigen Variablen sollten derzeit nicht zur Steuerung von Maßnahmen genutzt werden.

@@ -1,0 +1,167 @@
+[
+ {
+  "Abschnitt":"1",
+  "Kennzahl":"No-Show-Rate frühere No-Shows 0–2 \/ ab 3",
+  "Wert":"5,0 % \/ 33,6 %"
+ },
+ {
+  "Abschnitt":"1",
+  "Kennzahl":"No-Show-Rate Entfernung ≤ 5 \/ > 15 Meilen",
+  "Wert":"3,2 % \/ 25,0 %"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"Training \/ Test (No-Shows)",
+  "Wert":"300 (41) \/ 100 (13)"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Test @0,5 Baseline: Acc \/ Prec \/ Rec \/ F1 \/ AUC",
+  "Wert":"0,870 \/ — \/ 0,000 \/ 0,000 \/ —"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Test @0,5 Logistische Regression: Acc \/ Prec \/ Rec \/ F1 \/ AUC",
+  "Wert":"0,840 \/ 0,333 \/ 0,231 \/ 0,273 \/ 0,719"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Test @0,5 Entscheidungsbaum: Acc \/ Prec \/ Rec \/ F1 \/ AUC",
+  "Wert":"0,860 \/ 0,333 \/ 0,077 \/ 0,125 \/ 0,739"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Test @0,5 Random Forest: Acc \/ Prec \/ Rec \/ F1 \/ AUC",
+  "Wert":"0,870 \/ — \/ 0,000 \/ 0,000 \/ 0,786"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Test @0,5 Gradient Boosting: Acc \/ Prec \/ Rec \/ F1 \/ AUC",
+  "Wert":"0,870 \/ 0,500 \/ 0,231 \/ 0,316 \/ 0,780"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"CV-AUC Logistische Regression (Mittel ± SD, 5×10)",
+  "Wert":"0,774 ± 0,073"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Test-AUC Logistische Regression 95-%-Bereich (Bootstrap)",
+  "Wert":"0,53–0,88"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"CV-AUC Entscheidungsbaum (Mittel ± SD, 5×10)",
+  "Wert":"0,722 ± 0,087"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Test-AUC Entscheidungsbaum 95-%-Bereich (Bootstrap)",
+  "Wert":"0,60–0,86"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"CV-AUC Random Forest (Mittel ± SD, 5×10)",
+  "Wert":"0,751 ± 0,080"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Test-AUC Random Forest 95-%-Bereich (Bootstrap)",
+  "Wert":"0,63–0,92"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"CV-AUC Gradient Boosting (Mittel ± SD, 5×10)",
+  "Wert":"0,701 ± 0,086"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Test-AUC Gradient Boosting 95-%-Bereich (Bootstrap)",
+  "Wert":"0,63–0,91"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Gewählte Schwelle (max. F1, Out-of-Fold)",
+  "Wert":"0,18"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Out-of-Fold bei gewählter Schwelle: markiert \/ TP von 41",
+  "Wert":"66 \/ 25"
+ },
+ {
+  "Abschnitt":"6",
+  "Kennzahl":"Test bei gewählter Schwelle: markiert \/ gefunden von 13",
+  "Wert":"26 \/ 8"
+ },
+ {
+  "Abschnitt":"6",
+  "Kennzahl":"Test bei gewählter Schwelle: Precision \/ Recall \/ F1",
+  "Wert":"0,308 \/ 0,615 \/ 0,410"
+ },
+ {
+  "Abschnitt":"6",
+  "Kennzahl":"Anrufe je gefundenem No-Show",
+  "Wert":"3,2"
+ },
+ {
+  "Abschnitt":"6",
+  "Kennzahl":"Recall 95-%-Bereich (Bootstrap)",
+  "Wert":"0,33–0,88"
+ },
+ {
+  "Abschnitt":"6",
+  "Kennzahl":"Precision 95-%-Bereich (Bootstrap)",
+  "Wert":"0,14–0,49"
+ },
+ {
+  "Abschnitt":"6",
+  "Kennzahl":"Test, Einstellung 0,50: Anrufe \/ erreicht \/ verpasst \/ Fehlalarme",
+  "Wert":"9 \/ 3 \/ 10 \/ 6"
+ },
+ {
+  "Abschnitt":"6",
+  "Kennzahl":"Test, Einstellung 0,30: Anrufe \/ erreicht \/ verpasst \/ Fehlalarme",
+  "Wert":"17 \/ 6 \/ 7 \/ 11"
+ },
+ {
+  "Abschnitt":"6",
+  "Kennzahl":"Test, Einstellung 0,18: Anrufe \/ erreicht \/ verpasst \/ Fehlalarme",
+  "Wert":"26 \/ 8 \/ 5 \/ 18"
+ },
+ {
+  "Abschnitt":"6",
+  "Kennzahl":"Test, Einstellung 0,15: Anrufe \/ erreicht \/ verpasst \/ Fehlalarme",
+  "Wert":"31 \/ 9 \/ 4 \/ 22"
+ },
+ {
+  "Abschnitt":"6",
+  "Kennzahl":"Test, Einstellung 0,10: Anrufe \/ erreicht \/ verpasst \/ Fehlalarme",
+  "Wert":"40 \/ 10 \/ 3 \/ 30"
+ },
+ {
+  "Abschnitt":"7",
+  "Kennzahl":"Odds Ratio je früherem No-Show (95-%-KI, p)",
+  "Wert":"1,72 (1,38–2,13, p = 0,000)"
+ },
+ {
+  "Abschnitt":"7",
+  "Kennzahl":"Odds Ratio Urgent vs. Follow-up (95-%-KI, p)",
+  "Wert":"0,20 (0,05–0,88, p = 0,034)"
+ },
+ {
+  "Abschnitt":"7",
+  "Kennzahl":"Odds Ratio Routine vs. Follow-up (95-%-KI, p)",
+  "Wert":"0,49 (0,22–1,11, p = 0,087)"
+ },
+ {
+  "Abschnitt":"7",
+  "Kennzahl":"Odds Ratio je Meile Entfernung (95-%-KI, p)",
+  "Wert":"1,03 (0,95–1,12, p = 0,463)"
+ },
+ {
+  "Abschnitt":"7",
+  "Kennzahl":"Odds Ratio Medicare vs. Medicaid (95-%-KI, p)",
+  "Wert":"1,69 (0,53–5,41, p = 0,379)"
+ }
+]

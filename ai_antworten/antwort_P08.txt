@@ -1,0 +1,15 @@
+Antwort Prompt 8
+
+Mit den gegebenen Angaben lässt sich die Frage nicht eindeutig beantworten.
+
+Für die Wahrscheinlichkeit, dass ein Patient bei positivem Test tatsächlich Streptokokken hat (positiver prädiktiver Wert), braucht man zusätzlich die Anzahl bzw. den Anteil der tatsächlich Erkrankten unter den 44 Getesteten (Prävalenz).
+
+Rechenweg:
+
+PPV=Sensitivita¨t⋅Pra¨valenzSensitivita¨t⋅Pra¨valenz+(1−Spezifita¨t)⋅(1−Pra¨valenz)PPV=\frac{\text{Sensitivität}\cdot \text{Prävalenz}}{\text{Sensitivität}\cdot \text{Prävalenz}+(1-\text{Spezifität})\cdot (1-\text{Prävalenz})}
+
+Mit Sensitivität = 100 % und Spezifität = 86 % ergibt sich:
+
+PPV=pp+0,14 (1−p)PPV=\frac{p}{p+0{,}14\,(1-p)}
+
+Fehlende Information für eine sichere Antwort: Wie viele der 44 Patienten tatsächlich Streptokokken hatten (bzw. die Prävalenz in dieser Stichprobe). Ohne diese Angabe kann keine konkrete Zahl berechnet werden.

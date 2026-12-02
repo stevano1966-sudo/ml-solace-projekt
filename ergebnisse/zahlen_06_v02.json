@@ -1,0 +1,172 @@
+[
+ {
+  "Abschnitt":"1",
+  "Kennzahl":"CP3-Modell: Schwelle \/ Test-AUC \/ Test Anrufe–erreicht",
+  "Wert":"0,18 \/ 0,719 \/ 26–8"
+ },
+ {
+  "Abschnitt":"2\/3",
+  "Kennzahl":"Arbeitsmodell, V = 2: beste Einstellung \/ Test Anrufe–erreicht",
+  "Wert":"0,58 \/ 4–1"
+ },
+ {
+  "Abschnitt":"2\/3",
+  "Kennzahl":"Arbeitsmodell, V = 3: beste Einstellung \/ Test Anrufe–erreicht",
+  "Wert":"0,19 \/ 24–8"
+ },
+ {
+  "Abschnitt":"2\/3",
+  "Kennzahl":"Arbeitsmodell, V = 4: beste Einstellung \/ Test Anrufe–erreicht",
+  "Wert":"0,19 \/ 24–8"
+ },
+ {
+  "Abschnitt":"2\/3",
+  "Kennzahl":"Arbeitsmodell, V = 5: beste Einstellung \/ Test Anrufe–erreicht",
+  "Wert":"0,19 \/ 24–8"
+ },
+ {
+  "Abschnitt":"2\/3",
+  "Kennzahl":"Arbeitsmodell, V = 8: beste Einstellung \/ Test Anrufe–erreicht",
+  "Wert":"0,10 \/ 39–10"
+ },
+ {
+  "Abschnitt":"2\/3",
+  "Kennzahl":"Arbeitsmodell, V = 10: beste Einstellung \/ Test Anrufe–erreicht",
+  "Wert":"0,09 \/ 41–10"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"CP3-Modell: optimale Einstellung bei V = 4",
+  "Wert":"0,18"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"CV-AUC mit \/ ohne Versicherungstyp",
+  "Wert":"0,774 \/ 0,788"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"ohne Versicherungstyp mindestens gleich gut (Anteil Aufteilungen)",
+  "Wert":"78 %"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Arbeitsmodell Test-AUC",
+  "Wert":"0,722"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Test, Einstellung 0,50: Anrufe \/ erreicht \/ verpasst \/ Fehlalarme",
+  "Wert":"8 \/ 2 \/ 11 \/ 6"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Test, Einstellung 0,30: Anrufe \/ erreicht \/ verpasst \/ Fehlalarme",
+  "Wert":"17 \/ 6 \/ 7 \/ 11"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Test, Einstellung 0,19: Anrufe \/ erreicht \/ verpasst \/ Fehlalarme",
+  "Wert":"24 \/ 8 \/ 5 \/ 16"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Test, Einstellung 0,15: Anrufe \/ erreicht \/ verpasst \/ Fehlalarme",
+  "Wert":"32 \/ 9 \/ 4 \/ 23"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Test, Einstellung 0,10: Anrufe \/ erreicht \/ verpasst \/ Fehlalarme",
+  "Wert":"39 \/ 10 \/ 3 \/ 29"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Anrufe pro Kliniktag (Ø Patienten)",
+  "Wert":"8,1 (33,7)"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Alle 400: angerufen \/ erreicht von 54",
+  "Wert":"86 \/ 33"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Versicherung Medicaid: angerufen \/ erreicht von Ausfällen",
+  "Wert":"20 von 119 \/ 6 von 14"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Versicherung Medicare: angerufen \/ erreicht von Ausfällen",
+  "Wert":"14 von 48 \/ 7 von 10"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Versicherung Private: angerufen \/ erreicht von Ausfällen",
+  "Wert":"52 von 233 \/ 20 von 30"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Versicherung: Fisher p größter Unterschied",
+  "Wert":"0,24"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Terminart Follow-up: angerufen \/ erreicht von Ausfällen",
+  "Wert":"39 von 117 \/ 14 von 22"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Terminart Routine: angerufen \/ erreicht von Ausfällen",
+  "Wert":"41 von 227 \/ 17 von 29"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Terminart Urgent: angerufen \/ erreicht von Ausfällen",
+  "Wert":"6 von 56 \/ 2 von 3"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Terminart: Fisher p größter Unterschied",
+  "Wert":"1,00"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Entfernung ≤ 5 mi: angerufen \/ erreicht von Ausfällen",
+  "Wert":"5 von 124 \/ 2 von 4"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Entfernung 5–15 mi: angerufen \/ erreicht von Ausfällen",
+  "Wert":"28 von 156 \/ 10 von 20"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Entfernung > 15 mi: angerufen \/ erreicht von Ausfällen",
+  "Wert":"53 von 120 \/ 21 von 30"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Entfernung: Fisher p größter Unterschied",
+  "Wert":"0,58"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Alter ≤ 35: angerufen \/ erreicht von Ausfällen",
+  "Wert":"41 von 101 \/ 18 von 25"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Alter 36–55: angerufen \/ erreicht von Ausfällen",
+  "Wert":"36 von 202 \/ 12 von 23"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Alter > 55: angerufen \/ erreicht von Ausfällen",
+  "Wert":"9 von 97 \/ 3 von 6"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Alter: Fisher p größter Unterschied",
+  "Wert":"0,36"
+ }
+]

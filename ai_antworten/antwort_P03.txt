@@ -1,0 +1,49 @@
+
+Antwort Prompt 3
+
+==============================================================================
+Empfehlung: Nein, aus den vorliegenden Ergebnissen sollte kein Personalabbau empfohlen werden. Die positive Korrelation (+0,37) und die einfache Regression zeigen nur einen Zusammenhang, nicht die Ursache. Wahrscheinlich liegt ein Confounding-Effekt vor: An Tagen mit vielen geplanten Patienten wird mehr Personal eingeplant, gleichzeitig steigen aber auch die Wartezeiten. Deshalb sollte die Wirkung von staff_on_duty erst in einer multiplen Regression unter Kontrolle von patients_scheduled und is_weekend bewertet werden. Wenn der Koeffizient für staff_on_duty dann negativ oder nicht signifikant wird, wäre die ursprüngliche positive Beziehung durch Auslastung bzw. Wochenend-Effekte erklärt.
+
+# Benötigte Bibliotheken importieren
+import pandas as pd
+import statsmodels.api as sm
+
+# Daten laden
+df = pd.read_csv("solace_daily_ops.csv")
+
+# 1. Einfache Regression: nur Personal -> Wartezeit
+X_simple = sm.add_constant(df["staff_on_duty"])
+model_simple = sm.OLS(df["wait_time"], X_simple).fit()
+
+print("=== Einfache Regression ===")
+print(model_simple.summary())
+
+# 2. Multiple Regression:
+# Kontrolle für Patientenaufkommen und Wochenende
+X_multi = df[["staff_on_duty", "patients_scheduled", "is_weekend"]]
+X_multi = sm.add_constant(X_multi)
+
+model_multi = sm.OLS(df["wait_time"], X_multi).fit()
+
+print("\n=== Multiple Regression ===")
+print(model_multi.summary())
+
+# Vergleich der Koeffizienten
+print("\nKoeffizient staff_on_duty (einfach):",
+      round(model_simple.params["staff_on_duty"], 3))
+
+print("Koeffizient staff_on_duty (kontrolliert):",
+      round(model_multi.params["staff_on_duty"], 3))
+
+# Interpretation:
+# Wenn der Koeffizient von staff_on_duty nach Kontrolle deutlich kleiner,
+# negativ oder statistisch nicht signifikant wird, spricht das für
+# einen Confounding-Effekt durch Patientenaufkommen und/oder Wochenende.
+
+
+Mögliche Erklärungen außer einer direkten Wirkung des Personals:
+
+Patientenaufkommen (Confounder): Bei hoher Nachfrage werden mehr Mitarbeitende eingeplant und gleichzeitig entstehen längere Wartezeiten.
+Wochenendeffekt: Wochenenden können andere Prozesse, Öffnungszeiten oder Patiententypen mit sich bringen.
+Reaktive Einsatzplanung: Mehr Personal wird gerade an erwarteten „Stress-Tagen“ eingesetzt.
+Nicht beobachtete Faktoren: Schwere Fälle, Ausfälle von Systemen oder besondere Ereignisse können sowohl Personalbedarf als auch Wartezeiten beeinflussen.

@@ -1,0 +1,107 @@
+[
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"k = 2: Inertia \/ Silhouette",
+  "Wert":"897,6 \/ 0,3799"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"k = 3: Inertia \/ Silhouette",
+  "Wert":"730,3 \/ 0,3195"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Wiederholte Ausfälle: Patienten \/ Alter \/ Entfernung \/ Besuche \/ frühere Ausfälle",
+  "Wert":"92 \/ 35,6 \/ 15,6 \/ 1,9 \/ 4,38"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Wiederholte Ausfälle: Ausfallrate (95-%-Bereich)",
+  "Wert":"39,1 % (30 %–49 %; 36 von 92)"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Ältere Stammpatienten: Patienten \/ Alter \/ Entfernung \/ Besuche \/ frühere Ausfälle",
+  "Wert":"203 \/ 54,4 \/ 4,7 \/ 5,3 \/ 1,08"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Ältere Stammpatienten: Ausfallrate (95-%-Bereich)",
+  "Wert":"5,4 % (3 %–9 %; 11 von 203)"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Jüngere Gelegenheitspatienten: Patienten \/ Alter \/ Entfernung \/ Besuche \/ frühere Ausfälle",
+  "Wert":"105 \/ 35,9 \/ 14,6 \/ 1,7 \/ 0,80"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Jüngere Gelegenheitspatienten: Ausfallrate (95-%-Bereich)",
+  "Wert":"6,7 % (3 %–13 %; 7 von 105)"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"k = 2, Gruppe 0: Patienten \/ Ausfallrate",
+  "Wert":"223 \/ 6,3 %"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"k = 2, Gruppe 1: Patienten \/ Ausfallrate",
+  "Wert":"177 \/ 22,6 %"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Ward: Silhouette \/ ARI zu K-Means",
+  "Wert":"0,245 \/ 0,465"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"ARI zu true_segment (zufällig)",
+  "Wert":"0,3655 (0,0034)"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Stabilität: mittlerer ARI (5–95 %)",
+  "Wert":"0,973 (0,907–1,000)"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"PCA erklärte Streuung PC1 \/ PC2",
+  "Wert":"58,8 % \/ 20,6 %"
+ },
+ {
+  "Abschnitt":"6",
+  "Kennzahl":"Hauptlösung (4 Merkmale, z-Werte): ARI zu Hauptlösung \/ zu true_segment",
+  "Wert":"1,000 \/ 0,366"
+ },
+ {
+  "Abschnitt":"6",
+  "Kennzahl":"+ days_since_last_visit: ARI zu Hauptlösung \/ zu true_segment",
+  "Wert":"0,554 \/ 0,381"
+ },
+ {
+  "Abschnitt":"6",
+  "Kennzahl":"Min-Max statt z-Werte: ARI zu Hauptlösung \/ zu true_segment",
+  "Wert":"0,327 \/ 0,729"
+ },
+ {
+  "Abschnitt":"6",
+  "Kennzahl":"ohne previous_no_shows: ARI zu Hauptlösung \/ zu true_segment",
+  "Wert":"0,358 \/ 0,667"
+ },
+ {
+  "Abschnitt":"7",
+  "Kennzahl":"Test: Risikomodell (Notebook 06, 0,19) – Anrufe \/ erreicht",
+  "Wert":"24 \/ 8"
+ },
+ {
+  "Abschnitt":"7",
+  "Kennzahl":"Test: Segment „Wiederholte Ausfälle“ – Anrufe \/ erreicht",
+  "Wert":"17 \/ 9"
+ },
+ {
+  "Abschnitt":"7",
+  "Kennzahl":"Test: Regel: ≥ 3 frühere Ausfälle – Anrufe \/ erreicht",
+  "Wert":"27 \/ 9"
+ }
+]

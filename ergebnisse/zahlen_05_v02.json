@@ -1,0 +1,127 @@
+[
+ {
+  "Abschnitt":"1",
+  "Kennzahl":"Koeffizient Patienten (95-%-KI, p)",
+  "Wert":"+0,501 (0,401 bis 0,600, p = 5,1e-16)"
+ },
+ {
+  "Abschnitt":"1",
+  "Kennzahl":"Koeffizient Personal (95-%-KI, p)",
+  "Wert":"−1,276 (−1,782 bis −0,771, p = 2,8e-06)"
+ },
+ {
+  "Abschnitt":"1",
+  "Kennzahl":"Koeffizient Wochenende (95-%-KI, p)",
+  "Wert":"+2,298 (1,372 bis 3,224, p = 3,9e-06)"
+ },
+ {
+  "Abschnitt":"1",
+  "Kennzahl":"Achsenabschnitt",
+  "Wert":"5,129"
+ },
+ {
+  "Abschnitt":"1",
+  "Kennzahl":"R² \/ adj. R²",
+  "Wert":"0,667 \/ 0,656"
+ },
+ {
+  "Abschnitt":"1",
+  "Kennzahl":"F \/ F-Test p",
+  "Wert":"57,46 \/ 1,75e-20"
+ },
+ {
+  "Abschnitt":"1",
+  "Kennzahl":"Residual-SD (Min)",
+  "Wert":"2,042"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"Shapiro-Wilk p \/ Schiefe",
+  "Wert":"0,0125 \/ 0,563"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"Breusch-Pagan p",
+  "Wert":"0,782"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"Durbin-Watson",
+  "Wert":"2,142"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"VIF Patienten \/ Personal \/ Wochenende",
+  "Wert":"3,00 \/ 2,97 \/ 1,02"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"Cook-Distanz max \/ Tage > 4\/n",
+  "Wert":"0,202 \/ 5"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"Personal-KI robust (HC3)",
+  "Wert":"−1,89 bis −0,67"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"Personal-KI Bootstrap",
+  "Wert":"−1,82 bis −0,69"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"Personal ohne auffällige Tage",
+  "Wert":"−0,956"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Personal allein (p)",
+  "Wert":"+0,868 (p = 0,00039)"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Patienten allein \/ mit Personal",
+  "Wert":"0,318 \/ 0,531"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Korrelation Patienten–Personal",
+  "Wert":"0,814"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Minuten je SD: Patienten \/ Personal \/ Wochenende",
+  "Wert":"3,74 \/ −1,87 \/ 1,08"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Minuten über beobachteten Bereich",
+  "Wert":"12,51 \/ −7,66 \/ 2,30"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"CV-R² ohne Personal \/ mit \/ mit Interaktion",
+  "Wert":"0,434 \/ 0,563 \/ 0,545"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Interaktion Personal × Wochenende (KI, p)",
+  "Wert":"−0,191 (−0,845 bis 0,463, p = 0,563)"
+ },
+ {
+  "Abschnitt":"6",
+  "Kennzahl":"Patientenminuten je zusätzlicher Person am Wochenendtag",
+  "Wert":"45 (27 bis 63)"
+ },
+ {
+  "Abschnitt":"6",
+  "Kennzahl":"Personen, die 10 Patienten ausgleichen",
+  "Wert":"3,9 (grob 2,2 bis 7,8)"
+ },
+ {
+  "Abschnitt":"6",
+  "Kennzahl":"Typischer Werktag 35 Pat.\/9 Pers.: Vorhersage \/ Mittel-KI \/ einzelner Tag",
+  "Wert":"11,2 \/ 10,6–11,7 \/ 7,1–15,3"
+ }
+]

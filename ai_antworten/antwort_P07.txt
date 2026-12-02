@@ -1,0 +1,92 @@
+Antwort Prompt 7
+Anhang: solace_sprint1_patient_log.csv
+
+
+import pandas as pd
+from scipy.stats import binom
+
+# CSV laden
+df = pd.read_csv("solace_sprint1_patient_log.csv")
+
+# Nur geplante Termine im 4er-Block betrachten
+scheduled = df[df["scheduled"] == True].copy()
+
+# Block-ID bilden (Tag + Stunde = ein 4er-Block)
+scheduled["block_id"] = (
+    scheduled["day"].astype(str) + "_" +
+    scheduled["hour_of_day"].astype(str)
+)
+
+# No-Show-Rate auf Patientenebene
+p_no_show = scheduled["no_show"].mean()
+
+# Wahrscheinlichkeit, dass in einem 4er-Block mindestens ein Patient ausfällt
+# Annahme: unabhängige No-Shows mit gleicher Wahrscheinlichkeit p
+p_block_mind1 = 1 - (1 - p_no_show) ** 4
+
+# Tatsächliche Block-Ausfallrate aus den Daten
+block_stats = (
+    scheduled.groupby("block_id")["no_show"]
+    .sum()
+    .reset_index(name="anzahl_no_shows")
+)
+
+block_stats["mindestens_ein_ausfall"] = block_stats["anzahl_no_shows"] > 0
+
+empirische_blockrate = block_stats["mindestens_ein_ausfall"].mean()
+
+# Analyse nach Stunde
+hour_stats = (
+    scheduled.groupby("hour_of_day")["no_show"]
+    .agg(["count", "sum"])
+    .reset_index()
+)
+
+hour_stats["p_no_show"] = hour_stats["sum"] / hour_stats["count"]
+hour_stats["p_mindestens_ein_ausfall_im_block"] = (
+    1 - (1 - hour_stats["p_no_show"]) ** 4
+)
+
+# Empfehlung:
+# Überbuchung ab Wahrscheinlichkeit >= 20 %
+hour_stats["ueberbuchung_empfohlen"] = (
+    hour_stats["p_mindestens_ein_ausfall_im_block"] >= 0.20
+)
+
+print(f"No-Show-Rate pro Patient: {p_no_show:.3%}")
+print(f"Theoretische Wahrscheinlichkeit für mindestens einen Ausfall im 4er-Block: {p_block_mind1:.3%}")
+print(f"Empirische Wahrscheinlichkeit aus den Beobachtungen: {empirische_blockrate:.3%}")
+
+print("\nAnalyse nach Stunde:")
+print(
+    hour_stats[
+        [
+            "hour_of_day",
+            "p_no_show",
+            "p_mindestens_ein_ausfall_im_block",
+            "ueberbuchung_empfohlen",
+        ]
+    ]
+)
+
+# Optional: Wahrscheinlichkeit für genau 0,1,2,3,4 No-Shows je 4er-Block
+verteilung = pd.DataFrame({
+    "Anzahl_No_Shows": range(5),
+    "Wahrscheinlichkeit": [binom.pmf(k, 4, p_no_show) for k in range(5)]
+})
+
+print("\nBinomialverteilung je 4er-Block:")
+print(verteilung)
+
+
+Für die Klinikleitung
+
+Von 360 geplanten Terminen fallen 48 aus, entsprechend einer No-Show-Rate von 13,3 %. Auf Basis dieser Rate beträgt die Wahrscheinlichkeit, dass in einem 4er-Block mindestens ein Patient ausfällt, 43,5 % (1−0,867)4(1-0{,}867)^4, also fast jeder zweite Block. Aus den tatsächlich beobachteten 90 Blöcken hatten 38,9 % mindestens einen Ausfall. Eine Überbuchung mit einem fünften Patienten ist daher insbesondere in Zeitfenstern mit überdurchschnittlicher No-Show-Rate sinnvoll. Die Analyse sollte idealerweise stundenweise erfolgen; Blöcke mit einer Ausfallwahrscheinlichkeit von mindestens 20 % eignen sich für eine Überbuchung. Dadurch können freie Kapazitäten reduziert werden, ohne jeden Block pauschal stärker auszulasten.
+
+Annahmen und Einschränkungen
+
+Es wird angenommen, dass No-Shows zwischen Patienten unabhängig sind.
+Es wird angenommen, dass innerhalb der betrachteten Gruppe dieselbe No-Show-Wahrscheinlichkeit gilt.
+Nicht berücksichtigt werden Wochentagseffekte, Unterschiede zwischen Neu- und Bestandspatienten sowie saisonale Muster.
+Nicht berücksichtigt werden die Folgen einer Überbuchung, wenn alle fünf Patienten tatsächlich erscheinen (zusätzliche Wartezeiten, Überlastung).
+Walk-ins werden in dieser Rechnung nicht als Ausgleichskapazität modelliert.

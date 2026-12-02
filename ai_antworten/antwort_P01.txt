@@ -1,0 +1,88 @@
+
+## Alle Prompts mit Copilot
+## Antwort Prompt 1
+
+-------------------------------------------
+### Python Code
+
+import pandas as pd
+import statsmodels.api as sm
+
+# Daten einlesen
+df = pd.read_csv("solace_daily_ops.csv")
+
+# Regressoren auswählen
+X = df[["patients_scheduled", "staff_on_duty", "is_weekend"]]
+
+# Konstante (Intercept) hinzufügen
+X = sm.add_constant(X)
+
+# OLS-Regression schätzen
+model = sm.OLS(df["wait_time"], X).fit()
+
+# Koeffizienten
+print("Koeffizienten:")
+print(model.params)
+
+# 95-%-Konfidenzintervalle
+print("\n95-%-Konfidenzintervalle:")
+print(model.conf_int(alpha=0.05))
+
+# p-Werte
+print("\np-Werte:")
+print(model.pvalues)
+
+# Modellgüte
+print("\nR²:", model.rsquared)
+print("Adj. R²:", model.rsquared_adj)
+
+# Gesamttest des Modells
+print("\nF-Statistik:", model.fvalue)
+print("p-Wert des F-Tests:", model.f_pvalue)
+
+# Vollständige Zusammenfassung (optional)
+print(model.summary())
+
+---------------------------------------------------------------------
+
+Ergebnisse (OLS, n = 90): auf Basis von solace_daily_ops.csv.
+
+Parameter	Koeffizient	95%-KI	p-WertIntercept	5.129	[2.458; 7.800]	0.000254
+patients_scheduled	0.501	[0.401; 0.600]	5.07e-16
+staff_on_duty	-1.276	[-1.782; -0.771]	2.75e-06
+is_weekend	2.298	[1.372; 3.224]	3.90e-06
+
+Modellgüte
+
+R² = 0.667
+Adjustiertes R² = 0.656
+F-Test = 57.463
+p-Wert(F-Test) = 1.75e-20
+
+Interpretation für die Klinikleitung (max. 6 Sätze):
+ Jeder zusätzlich eingeplante Patient erhöht die erwartete mittlere Wartezeit um etwa 0,50 Minuten, wenn Personalstärke und Wochentagstyp gleich bleiben.
+ Jede zusätzliche Person im Dienst senkt die erwartete Wartezeit um etwa 1,28 Minuten, bei gleicher Auslastung und gleichem Wochentagstyp.
+ Wochenendtage weisen im Mittel 2,30 Minuten höhere Wartezeiten auf als Werktage, selbst nach Berücksichtigung von Patientenanzahl und Personalbesetzung.
+ Das Modell erklärt rund 66,7 % der Unterschiede der täglichen Wartezeiten (R² = 0,667).
+ Alle drei Einflussgrößen sind statistisch deutlich mit der Wartezeit verbunden (alle p < 0,001).
+ Die Ergebnisse sprechen dafür, dass höhere Buchungszahlen die Wartezeit erhöhen und zusätzliches Personal sie reduziert.
+
+Annahmen hinter diesen Zahlen:
+
+Linearer Zusammenhang zwischen Wartezeit und den drei Einflussgrößen.
+Unabhängigkeit der Beobachtungen (ein Kliniktag beeinflusst keinen anderen).
+Fehlerterme haben im Mittel den Wert 0.
+Konstante Fehlervarianz (Homoskedastizität).
+Residuen sind für Inferenzzwecke näherungsweise normalverteilt.
+Keine starke Multikollinearität zwischen den Regressoren.
+Das Modell enthält die wesentlichen Einflussgrößen oder ausgelassene Variablen verzerren die Schätzungen nicht wesentlich.
+Die 90 Tage sind repräsentativ für die betrachtete klinische Situation.
+
+Was das Ergebnis NICHT zeigt:
+
+Es zeigt keine Kausalität; aus der Regression allein folgt nicht, dass mehr Personal die Wartezeit ursächlich um exakt 1,28 Minuten senkt.
+Es zeigt nicht, welche Personalart (Ärzte, Pflege, Administration usw.) wirksam ist.
+Es zeigt nicht, ob die Effekte bei sehr hohen oder sehr niedrigen Auslastungen gleich bleiben.
+Es zeigt nicht die optimale Buchungsgrenze oder optimale Personalstärke.
+Es berücksichtigt keine weiteren möglichen Einflussfaktoren (z. B. Fallmix, Krankheitsausfälle, Stoßzeiten, Prozessänderungen).
+Es liefert Durchschnittseffekte und keine Garantie für die Wartezeit eines einzelnen Tages.

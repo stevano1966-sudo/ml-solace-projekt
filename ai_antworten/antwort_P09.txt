@@ -1,0 +1,33 @@
+Antwort Prompt 9
+
+Begründung der Verteilungswahl:
+ Die Wartezeit ist eine stetige Variable mit n=578n=578 Beobachtungen. Da Mittelwert (8,9 Minuten) und Standardabweichung (5,7 Minuten) gegeben sind und keine Information über eine andere Verteilung vorliegt, wird die Wartezeit näherungsweise als normalverteilt modelliert. Für die Schätzung einer Überschreitungswahrscheinlichkeit ist dies ein übliches Vorgehen.
+
+# Berechnung der Wahrscheinlichkeit für eine Wartezeit > 20 Minuten
+# Annahme: Die Wartezeiten sind näherungsweise normalverteilt.
+
+from scipy.stats import norm
+
+# Gegebene Kennzahlen
+mittelwert = 8.9          # Minuten
+standardabweichung = 5.7  # Minuten
+
+# Gesuchter Schwellenwert
+grenze = 20
+
+# Wahrscheinlichkeit P(X > 20)
+wahrscheinlichkeit = 1 - norm.cdf(grenze,
+                                  loc=mittelwert,
+                                  scale=standardabweichung)
+
+print(f"Wahrscheinlichkeit für Wartezeit > 20 Minuten: {wahrscheinlichkeit:.4%}")
+
+
+Zur Kontrolle der Rechnung:
+
+z=20−8,95,7≈1,95z=\frac{20-8{,}9}{5{,}7}\approx1{,}95 P(X>20)=1−Φ(1,95)≈0,0258P(X>20)=1-\Phi(1{,}95)\approx0{,}0258
+
+⇒ Wahrscheinlichkeit ≈ 2,58 %
+
+Satz für die Klinikleitung:
+ Unter Annahme einer Normalverteilung der Wartezeiten beträgt die Wahrscheinlichkeit, dass ein erschienener Patient länger als 20 Minuten wartet, etwa 2,6 %.

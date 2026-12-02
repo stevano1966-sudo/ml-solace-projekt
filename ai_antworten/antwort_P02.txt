@@ -1,0 +1,22 @@
+
+## Alle Prompts mit Copilot
+## Antwort Prompt 2
+
+==============================================================================
+
+0,5006 (Zeile „patients_scheduled“, Spalte „coef“)
+ Alltagssprache: Jeder zusätzlich eingeplante Patient erhöht die erwartete Wartezeit im Durchschnitt um etwa 0,5 Minuten, wenn die Zahl der eingesetzten Mitarbeitenden und die Frage „Wochenende oder nicht“ gleich bleiben.
+ Warum dieses Ergebnis ausgewählt wurde: Dieser Wert beschreibt direkt den Einfluss der Terminplanung auf die Wartezeiten und ist damit für Buchungsgrenzen unmittelbar relevant.
+ Prüfauftrag: Die Zahl stammt aus der Zeile patients_scheduled und der Spalte coef. Der Satz behauptet nicht, dass jeder einzelne zusätzliche Patient immer exakt 0,5 Minuten mehr Wartezeit verursacht oder dass dies ein sicherer Kausalzusammenhang ist.
+
+−1,2765 (Zeile „staff_on_duty“, Spalte „coef“)
+ Alltagssprache: Eine zusätzliche diensthabende Kraft senkt die erwartete Wartezeit im Durchschnitt um etwa 1,3 Minuten, wenn Patientenzahl und Wochenende gleich bleiben.
+ Warum dieses Ergebnis ausgewählt wurde: Dies ist der wichtigste direkt beeinflussbare Hebel der Dienstplanung und zeigt den Zusammenhang zwischen Personalbesetzung und Wartezeit.
+ Prüfauftrag: Die Zahl stammt aus der Zeile staff_on_duty und der Spalte coef. Der Satz behauptet nicht, dass jede zusätzliche Kraft unter allen Umständen genau 1,3 Minuten einspart oder dass Personalaufstockung allein alle Wartezeitprobleme löst.
+
+0,667 (Zeile „R-squared“)
+ Alltagssprache: Das Modell erklärt rund 67 % der Unterschiede in den Wartezeiten anhand von Patientenzahl, Personalbesetzung und Wochenendbetrieb.
+ Warum dieses Ergebnis ausgewählt wurde: Diese Kennzahl beschreibt, wie gut die drei Faktoren gemeinsam die Wartezeiten erklären, und gibt den Entscheidern ein Gefühl für die Verlässlichkeit des Modells.
+ Prüfauftrag: Die Zahl stammt aus der Zeile R-squared. Der Satz behauptet nicht, dass 67 % der Wartezeit selbst verursacht werden oder dass das Modell perfekte Vorhersagen liefert; etwa 33 % der Unterschiede werden durch andere Einflüsse oder Zufall erklärt.
+
+Warum andere Werte nicht in die Top 3 kamen: Der Wochenend-Effekt (2,2983 Minuten) ist ebenfalls operativ relevant, aber für Dienst- und Buchungsentscheidungen sind Patientenanzahl, Personalbesetzung und die Gesamtgüte des Modells meist die drei wichtigsten Management-Botschaften. Die Diagnostikwerte (Shapiro-Wilk, Cook-Distanz, Korrelation 0,814) sind eher für die statistische Einordnung als für die Verwaltungszusammenfassung gedacht.

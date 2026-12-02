@@ -1,0 +1,136 @@
+Antwort P07b – Überbuchung: Ausfälle im 4er-Block (Code ausführen)
+Anhang: solace_sprint1_patient_log.csv
+
+Verwendeter Python-Code (ausgeführt auf solace_sprint1_patient_log.csv):
+
+import pandas as pd
+from scipy.stats import chi2_contingency
+
+# Datei laden
+df = pd.read_csv("solace_sprint1_patient_log.csv")
+
+# Nur geplante Termine betrachten
+sched = df[df["scheduled"] == True].copy()
+
+# 4er-Blöcke bilden (gleicher Tag + gleiche Stunde)
+blocks = (
+    sched.groupby(["day", "hour_of_day"])
+         .agg(
+             patients=("patient_id", "count"),
+             no_shows=("no_show", "sum")
+         )
+)
+
+# Nur vollständige 4er-Blöcke
+blocks = blocks[blocks["patients"] == 4]
+
+# Wahrscheinlichkeit: mindestens ein No-Show im Block
+p_block = (blocks["no_shows"] >= 1).mean()
+
+# No-Show-Raten nach Besuchstyp
+vt = sched.groupby("visit_type").agg(
+    n=("no_show", "size"),
+    no_shows=("no_show", "sum")
+)
+vt["rate"] = vt["no_shows"] / vt["n"]
+
+# Statistischer Test
+cont = pd.crosstab(sched["visit_type"], sched["no_show"])
+chi2, p, dof, exp = chi2_contingency(cont)
+
+# Blockspezifische Wahrscheinlichkeit aus Terminmix
+mix = sched.groupby(
+    ["day", "hour_of_day", "visit_type"]
+).size().unstack(fill_value=0)
+
+for c in ["New", "Follow-up"]:
+    if c not in mix.columns:
+        mix[c] = 0
+
+p_new = vt.loc["New", "rate"]
+p_fu = vt.loc["Follow-up", "rate"]
+
+mix["p_at_least_one"] = (
+    1
+    - (1 - p_new) ** mix["New"]
+    * (1 - p_fu) ** mix["Follow-up"]
+)
+
+print("P_BLOCK_AT_LEAST_ONE_NO_SHOW =", round(p_block, 4))
+print("\nVISIT_TYPE_RATES")
+print(vt.round(4))
+print(f"\nCHI2={chi2:.4f}, p={p:.6f}")
+
+print("\nTOP_BLOCKS")
+print(
+    mix[["New", "Follow-up", "p_at_least_one"]]
+    .sort_values("p_at_least_one", ascending=False)
+    .head(10)
+    .round(4)
+)
+
+print("\nBOTTOM_BLOCKS")
+print(
+    mix[["New", "Follow-up", "p_at_least_one"]]
+    .sort_values("p_at_least_one")
+    .head(10)
+    .round(4)
+)
+
+
+Tatsächliche Ausgabe:
+
+P_BLOCK_AT_LEAST_ONE_NO_SHOW= 0.4444
+
+VISIT_TYPE_RATES
+              n  no_shows    rate
+visit_type
+Follow-up   187         5  0.0267
+New         173        47  0.2717
+
+CHI2=41.6669, p=0.000000
+
+TOP_BLOCKS
+visit_type       New  Follow-up  p_at_least_one
+day hour_of_day
+9   5              4          0          0.7186
+4   4              4          0          0.7186
+8   5              4          0          0.7186
+    7              4          0          0.7186
+4   2              4          0          0.7186
+7   4              4          0          0.7186
+2   4              3          1          0.6240
+    0              3          1          0.6240
+3   2              3          1          0.6240
+    0              3          1          0.6240
+
+BOTTOM_BLOCKS
+visit_type       New  Follow-up  p_at_least_one
+day hour_of_day
+1   1              0          4          0.1027
+2   8              0          4          0.1027
+9   8              0          4          0.1027
+7   8              0          4          0.1027
+3   6              0          4          0.1027
+    3              0          4          0.1027
+2   3              1          3          0.3285
+1   0              1          3          0.3285
+9   0              1          3          0.3285
+8   8              1          3          0.3285
+
+
+Für die Klinikleitung (max. 6 Sätze):
+ Über alle 4er-Blöcke liegt die Wahrscheinlichkeit für mindestens einen Ausfall bei 44,44 %.
+ Die No-Show-Rate unterscheidet sich stark nach Terminart: 27,17 % bei New-Patienten gegenüber 2,67 % bei Follow-up-Patienten.
+ Der Unterschied ist statistisch hochsignifikant (χ² = 41,6669; p < 0,000001).
+ Eine Überbuchung lohnt sich insbesondere in Blöcken mit 4 New-Terminen, weil dort die Wahrscheinlichkeit für mindestens einen Ausfall 71,86 % beträgt.
+ Bei Blöcken mit 3 New- und 1 Follow-up-Termin liegt diese Wahrscheinlichkeit noch bei 62,40 %.
+ Bei Blöcken mit 4 Follow-up-Terminen beträgt sie dagegen nur 10,27 %; dort ist eine Überbuchung deutlich weniger attraktiv.
+
+Prüfauftrag / Annahmen:
+
+Annahme: No-Shows einzelner Patienten sind innerhalb eines Blocks voneinander unabhängig.
+Annahme: Die beobachteten No-Show-Raten (27,17 % bzw. 2,67 %) bleiben künftig stabil.
+Nicht berücksichtigt: Wochentagseffekte, Uhrzeit-Effekte, Saisonabhängigkeiten, Wetter, Erinnerungsanrufe, Patientenhistorie oder Korrelationen zwischen Ausfällen.
+Nicht berücksichtigt: Unterschiedliche Behandlungsdauern und die operative Auswirkung zusätzlicher Patienten auf Wartezeiten.
+Kosten einer Überbuchung, wenn alle Patienten erscheinen: Statt 4 erscheinen 5 Patienten im gleichen Stundenblock; dadurch entsteht die zusätzliche Belastung eines kompletten weiteren Arzt-/Behandlungsslots sowie potenziell längere Wartezeiten und Überstunden.

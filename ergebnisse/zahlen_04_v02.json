@@ -1,0 +1,132 @@
+[
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"P(Ausfall | Follow-up) (95-%-Bereich)",
+  "Wert":"2,7 % (5 von 187; 1,1 %–6,1 %)"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"P(Ausfall | New) (95-%-Bereich)",
+  "Wert":"27,2 % (47 von 173; 21,1 %–34,2 %)"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"P(Ausfall) alle geplanten Termine",
+  "Wert":"14,4 %"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"Verhältnis New \/ Follow-up; Fisher p",
+  "Wert":"10,2; 6,7e-12"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"Blöcke mit ≥ 1 \/ ≥ 2 Ausfällen (beobachtet)",
+  "Wert":"44,4 % \/ 11,1 %"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"0 Neupatienten im Block: P(≥ 1) \/ P(kein Ausfall) \/ Blöcke",
+  "Wert":"10,3 % \/ 89,7 % \/ 6"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"1 Neupatienten im Block: P(≥ 1) \/ P(kein Ausfall) \/ Blöcke",
+  "Wert":"32,9 % \/ 67,1 % \/ 26"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"2 Neupatienten im Block: P(≥ 1) \/ P(kein Ausfall) \/ Blöcke",
+  "Wert":"49,8 % \/ 50,2 % \/ 33"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"3 Neupatienten im Block: P(≥ 1) \/ P(kein Ausfall) \/ Blöcke",
+  "Wert":"62,4 % \/ 37,6 % \/ 19"
+ },
+ {
+  "Abschnitt":"2",
+  "Kennzahl":"4 Neupatienten im Block: P(≥ 1) \/ P(kein Ausfall) \/ Blöcke",
+  "Wert":"71,9 % \/ 28,1 % \/ 6"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Strep: Tests \/ krank \/ positiv \/ richtig positiv",
+  "Wert":"44 \/ 2 \/ 8 \/ 2"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"Sensitivität \/ Spezifität \/ Prävalenz",
+  "Wert":"100,0 % \/ 85,7 % \/ 4,5 %"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"P(krank | positiv) (95-%-Bereich)",
+  "Wert":"25,0 % (7 %–59 %)"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"P(krank | positiv) bei Prävalenz 4,5 %",
+  "Wert":"24,8 %"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"P(krank | positiv) bei Prävalenz 10,0 %",
+  "Wert":"43,7 %"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"P(krank | positiv) bei Prävalenz 20,0 %",
+  "Wert":"63,6 %"
+ },
+ {
+  "Abschnitt":"3",
+  "Kennzahl":"P(krank | positiv) bei Prävalenz 30,0 %",
+  "Wert":"75,0 %"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Walk-ins je Slot: Mittel \/ Varianz \/ Dispersion p",
+  "Wert":"3,00 \/ 6,54 \/ 8.9e−10"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Slot 3: Mittel \/ P(≥ 6)",
+  "Wert":"6,3 \/ 60,1 %"
+ },
+ {
+  "Abschnitt":"4",
+  "Kennzahl":"Slot 4: Mittel \/ P(≥ 6)",
+  "Wert":"6,9 \/ 68,6 %"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Wartezeit Normal: P(> 15) \/ P(> 20)",
+  "Wert":"14,0 % \/ 2,5 %"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Wartezeit Gamma: P(> 15) \/ P(> 20)",
+  "Wert":"13,7 % \/ 4,9 %"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Wartezeit beobachtet: P(> 15) \/ P(> 20)",
+  "Wert":"13,1 % \/ 3,8 %"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Normalverteilung: P(Wartezeit < 0)",
+  "Wert":"5,8 %"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Gamma: Form \/ Skala; KS p",
+  "Wert":"2,41 \/ 3,69; 0,40"
+ },
+ {
+  "Abschnitt":"5",
+  "Kennzahl":"Untersuchungsdauer: Mittel \/ SD \/ Shapiro p",
+  "Wert":"21,6 \/ 4,0 \/ 0,96"
+ }
+]
